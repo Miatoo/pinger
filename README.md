@@ -3,7 +3,7 @@
 
 <a id="zh"></a>
 
-# Pinger · v1.0.4beta
+# Pinger · v1.0.5beta
 
 把 Android 手机变成一块「快捷键面板」：在 Photoshop、剪辑软件里，用手机按键、旋钮代替键盘快捷键。
 
@@ -14,18 +14,21 @@
 
 ## 本版要点
 
-- 修复 release 包 Wi‑Fi 明文被系统拦截（CLEARTEXT not permitted），局域网 `ws://` 可连
-- HID 注册增加 10 秒超时；不支持 HID Device 的机型会提示改用 Wi‑Fi 模式
-- Windows 端：解压 zip 后双击 **PingerSettings.exe**（自带运行库，会请求管理员权限）
+- 修复新建横/竖滑块底色溢出成超大色块
+- 新建按键与原版皮肤克隆源对齐（`cloneOf` / 同类匹配）
+- 修复世界皮肤：删除原装键残留、新建滑块透明、恢复默认后滑块消失
+- 布局编辑：拖动时滑块填充色不再偶发消失
+- 增加按键音效
+- 优化其他语言翻译
 
 ---
 
-## 你需要下载什么
+## 下载
 
-| 软件 | 装在哪 | 干什么 |
-|--|--|--|
-| **Pinger**（`Pinger-v1.0.4beta.apk`） | Android 手机 | 主界面，真正操作按键 |
-| **Pinger Settings**（`PingerSettings-Windows-portable-v1.0.4beta.zip`） | Windows 电脑 | ① 改排版 / 快捷键并同步<br>② WiFi 模式时代为按键 |
+| 文件 | 说明 |
+| --- | --- |
+| **Pinger-v1.0.5beta.apk** | Android 手机，必装 |
+| **PingerSettings-Windows-portable-v1.0.5beta.zip** | Windows 便携版：解压后双击 **PingerSettings.exe** |
 
 日常最常用：**只装手机 Pinger + 蓝牙连电脑**，不必装电脑端。  
 蓝牙不好用时：解压 Settings zip → 双击 **PingerSettings.exe** → 手机切 WiFi。
@@ -140,17 +143,21 @@ Turn an Android phone into a shortcut pad: use keys and knobs instead of keyboar
 
 ## Highlights
 
-- Fix: release builds blocked LAN cleartext (`ws://`) — Wi‑Fi mode works on Android 9+
-- HID register now times out after 10s and suggests switching to Wi‑Fi on unsupported ROMs
-
+- Fix huge fill overflow on newly added H/V sliders
+- New keys align with stock skin clone sources (`cloneOf` / same-type matching)
+- World skin: fix stock-key delete residue, transparent new sliders, and missing sliders after restore defaults
+- Layout editor: slider fill no longer vanishes mid-drag
+- Add key press sound effects
+- Improve translations for other languages
 ---
 
 ## What to download
 
-| App | Where | Purpose |
-|--|--|--|
-| **Pinger** (phone APK) | Android phone | Main UI — the keys you press |
-| **Pinger Settings** (Windows portable, optional) | Windows PC | ① Edit layout / shortcuts and sync to the phone<br>② Inject keys when the phone uses **Wi‑Fi mode** |
+| File | Notes |
+| --- | --- |
+| **Pinger-v1.0.5beta.apk** | Android — required |
+| **PingerSettings-Windows-portable-v1.0.5beta.zip** | Windows portable: unzip → run **PingerSettings.exe** |
+
 
 Most users only need **phone Pinger + Bluetooth**.  
 If Bluetooth HID fails, install **Pinger Settings** and switch the phone to Wi‑Fi (no other companion app required).
